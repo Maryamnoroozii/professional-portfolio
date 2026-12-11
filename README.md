@@ -1,5 +1,8 @@
 # Maryam Noroozi | Professional Portfolio
 
+📲 **[Try & install Hamrah Man | نصب همراه من روی آیفون و اندروید](https://maryamnoroozii.github.io/professional-portfolio/projects/hamrah-man/mobile/)** — [Installation and user guide | راهنمای نصب و کاربری](projects/hamrah-man/USER-GUIDE-FA.md).
+
+
 **Product & Project Management · Business Intelligence · AI-assisted Digital Product Design**
 
 Welcome to my portfolio of digital solutions, product case studies, and practical tools. I bring more than a decade of experience in project and product management, business analysis, and banking technology, with a growing focus on data analytics and AI-assisted product development.
