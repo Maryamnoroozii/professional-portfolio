@@ -7,11 +7,12 @@
 
 Welcome to my portfolio of digital solutions, product case studies, and practical tools. I bring more than a decade of experience in project and product management, business analysis, and banking technology, with a growing focus on data analytics and AI-assisted product development.
 
-## Featured project
+## Featured projects
 
 | Project | Focus | Status |
 | --- | --- | --- |
 | [Hamrah Man — Personal Life Management](projects/hamrah-man/README.md) | Product design, personal productivity, UX, reporting | Version 1.1 prototype |
+| [AdventureWorks 2019 — Executive BI Report](https://github.com/Maryamnoroozii/PowerBI-Dashbaord) | Power BI, DAX, business intelligence, management reporting | Portfolio prototype · [Persian user guide](https://github.com/Maryamnoroozii/PowerBI-Dashbaord/blob/main/USER-GUIDE-FA.md) |
 
 ## Portfolio areas
 
